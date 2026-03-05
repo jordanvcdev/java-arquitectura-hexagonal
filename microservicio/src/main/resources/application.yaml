@@ -27,7 +27,7 @@ spring:
     username: sa
     password:
     hikari:
-      pool-name: pool
+      poolName: pool
 
   h2:
     console:
