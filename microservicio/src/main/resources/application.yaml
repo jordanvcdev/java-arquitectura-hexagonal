@@ -10,29 +10,15 @@ server:
       session:
          timeout: 21600s
 
-#spring:
-#   datasource:
-#      driver-class-name: com.mysql.cj.jdbc.Driver
-#      type: com.zaxxer.hikari.HikariDataSource
-#      jdbcUrl: jdbc:mysql://localhost:3306/nomina
-#      username: root
-#      password: 123456
-#      hikari:
-#         poolName: pool
-
 spring:
-  datasource:
-    driver-class-name: org.h2.Driver
-    url: jdbc:h2:mem:nomina
-    username: sa
-    password:
-    hikari:
-      poolName: pool
-
-  h2:
-    console:
-      enabled: true
-      path: /h2-console
+   datasource:
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      type: com.zaxxer.hikari.HikariDataSource
+      jdbcUrl: jdbc:mysql://localhost:3306/nomina
+      username: root
+      password: 123456
+      hikari:
+         poolName: pool
 
 addons:
    sonarcloud:

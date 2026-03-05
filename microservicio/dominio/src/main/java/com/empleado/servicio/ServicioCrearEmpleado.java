@@ -1,0 +1,29 @@
+package com.empleado.servicio;
+
+import com.dominio.excepcion.ExcepcionDuplicidad;
+import com.empleado.modelo.entidad.Empleado;
+import com.empleado.puerto.repositorio.RepositorioEmpleado;
+
+public class ServicioCrearEmpleado {
+
+    private static final String EL_USUARIO_YA_EXISTE_EN_EL_SISTEMA = "El empleado ya existe en el sistema";
+
+    private final RepositorioEmpleado repositorioEmpleado;
+
+    public ServicioCrearEmpleado(RepositorioEmpleado repositorioEmpleado) {
+        this.repositorioEmpleado = repositorioEmpleado;
+    }
+
+    public Long ejecutar(Empleado empleado) {
+        validarExistenciaPrevia(empleado);
+        return this.repositorioEmpleado.crear(empleado);
+    }
+
+    public void validarExistenciaPrevia(Empleado empleado) {
+        boolean existe = this.repositorioEmpleado.existe(empleado.getCedula());
+        if(existe) {
+            throw new ExcepcionDuplicidad(EL_USUARIO_YA_EXISTE_EN_EL_SISTEMA);
+        }
+    }
+
+}
