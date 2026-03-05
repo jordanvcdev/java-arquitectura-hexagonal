@@ -1,4 +1,4 @@
-package com.ceiba.manejador;
+package com.manejador;
 
 import org.springframework.transaction.annotation.Transactional;
 

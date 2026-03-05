@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.ceiba.infraestructura.actuator;
+package com.infraestructura.actuator;
 
 import java.sql.Connection;
 import java.sql.ResultSet;

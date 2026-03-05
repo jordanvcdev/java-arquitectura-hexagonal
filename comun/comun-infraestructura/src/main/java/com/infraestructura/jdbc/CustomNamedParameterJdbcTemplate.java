@@ -1,9 +1,9 @@
-package com.ceiba.infraestructura.jdbc;
+package com.infraestructura.jdbc;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
 
-import com.ceiba.infraestructura.excepcion.ExcepcionTecnica;
+import com.infraestructura.excepcion.ExcepcionTecnica;
 import org.springframework.jdbc.core.namedparam.MapSqlParameterSource;
 import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
 import org.springframework.jdbc.support.GeneratedKeyHolder;

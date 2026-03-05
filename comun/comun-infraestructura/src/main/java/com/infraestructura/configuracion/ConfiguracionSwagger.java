@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.configuracion;
+package com.infraestructura.configuracion;
 
 import com.google.common.collect.Sets;
 import org.springframework.context.annotation.Bean;

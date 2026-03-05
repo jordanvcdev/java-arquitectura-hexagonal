@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.jdbc;
+package com.infraestructura.jdbc;
 
 import java.sql.ResultSet;
 import java.sql.SQLException;

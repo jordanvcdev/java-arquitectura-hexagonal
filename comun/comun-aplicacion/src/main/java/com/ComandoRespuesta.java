@@ -1,4 +1,4 @@
-package com.ceiba;
+package com;
 
 public class ComandoRespuesta<T> {
 

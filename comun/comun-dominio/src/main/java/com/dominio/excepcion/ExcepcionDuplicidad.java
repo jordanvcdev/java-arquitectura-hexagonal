@@ -1,4 +1,4 @@
-package com.ceiba.dominio.excepcion;
+package com.dominio.excepcion;
 
 public class ExcepcionDuplicidad extends RuntimeException {
 

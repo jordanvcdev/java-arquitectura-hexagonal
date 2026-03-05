@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.jdbc.sqlstatement;
+package com.infraestructura.jdbc.sqlstatement;
 
 import org.springframework.beans.factory.config.BeanPostProcessor;
 import org.springframework.stereotype.Component;

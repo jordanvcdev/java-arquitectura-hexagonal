@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.configuracion;
+package com.infraestructura.configuracion;
 
 import com.fasterxml.jackson.core.JsonGenerator;
 import com.fasterxml.jackson.core.JsonParser;

@@ -1,8 +1,8 @@
-package com.ceiba.infraestructura.configuracion;
+package com.infraestructura.configuracion;
 
 import javax.sql.DataSource;
 
-import com.ceiba.infraestructura.actuator.DataSourceHealthIndicator;
+import com.infraestructura.actuator.DataSourceHealthIndicator;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 

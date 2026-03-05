@@ -1,6 +1,6 @@
-package com.ceiba.infraestructura.actuator;
+package com.infraestructura.actuator;
 
-import com.ceiba.infraestructura.excepcion.ExcepcionTecnica;
+import com.infraestructura.excepcion.ExcepcionTecnica;
 
 /**
  * Interface que tiene por objetivo ser implementada por todos los bloques 

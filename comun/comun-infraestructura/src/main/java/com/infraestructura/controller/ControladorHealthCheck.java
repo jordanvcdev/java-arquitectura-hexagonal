@@ -1,14 +1,14 @@
-package com.ceiba.infraestructura.controller;
+package com.infraestructura.controller;
 
 import java.util.List;
 
-import com.ceiba.infraestructura.actuator.ManejadorHealthCheckBloques;
+import com.infraestructura.actuator.ManejadorHealthCheckBloques;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-import com.ceiba.infraestructura.error.ErrorHealthCheck;
+import com.infraestructura.error.ErrorHealthCheck;
 
 @RestController
 @RequestMapping("/healthCheck")

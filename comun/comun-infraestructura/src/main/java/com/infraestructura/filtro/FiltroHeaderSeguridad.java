@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.filtro;
+package com.infraestructura.filtro;
 
 import javax.servlet.Filter;
 import javax.servlet.FilterChain;

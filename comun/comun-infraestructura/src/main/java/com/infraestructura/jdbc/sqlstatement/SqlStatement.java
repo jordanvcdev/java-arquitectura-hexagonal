@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.jdbc.sqlstatement;
+package com.infraestructura.jdbc.sqlstatement;
 
 import java.lang.annotation.Documented;
 import java.lang.annotation.ElementType;

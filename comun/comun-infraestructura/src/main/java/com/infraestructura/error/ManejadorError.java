@@ -1,10 +1,21 @@
-package com.ceiba.infraestructura.error;
+package com.infraestructura.error;
 
 
 import java.util.concurrent.ConcurrentHashMap;
 
-import com.ceiba.dominio.excepcion.*;
-import com.ceiba.infraestructura.excepcion.ExcepcionTecnica;
+import com.dominio.excepcion.ExcepcionCedula;
+import com.dominio.excepcion.ExcepcionDuplicidad;
+import com.dominio.excepcion.ExcepcionEdad;
+import com.dominio.excepcion.ExcepcionError;
+import com.dominio.excepcion.ExcepcionErrorFecha;
+import com.dominio.excepcion.ExcepcionLongitudValor;
+import com.dominio.excepcion.ExcepcionPagoDomingo;
+import com.dominio.excepcion.ExcepcionSalario;
+import com.dominio.excepcion.ExcepcionSinDatos;
+import com.dominio.excepcion.ExcepcionValidarSalario;
+import com.dominio.excepcion.ExcepcionValorInvalido;
+import com.dominio.excepcion.ExcepcionValorObligatorio;
+import com.infraestructura.excepcion.ExcepcionTecnica;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;

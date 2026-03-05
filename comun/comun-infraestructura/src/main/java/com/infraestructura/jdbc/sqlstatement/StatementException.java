@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.jdbc.sqlstatement;
+package com.infraestructura.jdbc.sqlstatement;
 
 public class StatementException extends RuntimeException {
 

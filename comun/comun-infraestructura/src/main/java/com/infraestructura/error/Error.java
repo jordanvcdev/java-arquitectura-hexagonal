@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.error;
+package com.infraestructura.error;
 
 public class Error {
     

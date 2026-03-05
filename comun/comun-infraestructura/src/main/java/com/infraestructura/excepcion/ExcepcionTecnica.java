@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.excepcion;
+package com.infraestructura.excepcion;
 
 public class ExcepcionTecnica extends RuntimeException {
 

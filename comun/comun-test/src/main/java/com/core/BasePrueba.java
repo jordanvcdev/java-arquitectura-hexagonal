@@ -1,4 +1,4 @@
-package com.ceiba.core;
+package com.core;
 
 import static org.junit.Assert.fail;
 

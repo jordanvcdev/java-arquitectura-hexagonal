@@ -1,4 +1,4 @@
-package com.ceiba.dominio;
+package com.dominio;
 
 import java.time.LocalDateTime;
 import java.util.Arrays;
@@ -7,9 +7,9 @@ import java.util.Optional;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-import com.ceiba.dominio.excepcion.ExcepcionLongitudValor;
-import com.ceiba.dominio.excepcion.ExcepcionValorInvalido;
-import com.ceiba.dominio.excepcion.ExcepcionValorObligatorio;
+import com.dominio.excepcion.ExcepcionLongitudValor;
+import com.dominio.excepcion.ExcepcionValorInvalido;
+import com.dominio.excepcion.ExcepcionValorObligatorio;
 
 public class ValidadorArgumento {
 	

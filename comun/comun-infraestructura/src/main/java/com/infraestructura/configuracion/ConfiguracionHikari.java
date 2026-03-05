@@ -1,4 +1,4 @@
-package com.ceiba.infraestructura.configuracion;
+package com.infraestructura.configuracion;
 
 import javax.sql.DataSource;
 

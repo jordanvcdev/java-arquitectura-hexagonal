@@ -1,8 +1,8 @@
-package com.ceiba.infraestructura.configuracion;
+package com.infraestructura.configuracion;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import com.ceiba.infraestructura.filtro.FiltroHeaderSeguridad;
+import com.infraestructura.filtro.FiltroHeaderSeguridad;
 
 @Configuration
 public class ConfiguracionHeader {
